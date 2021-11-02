@@ -1,0 +1,1 @@
+`# 1) El sistema de pezca es de ultima generación y funciona de tal forma que si pescas algo se venderá bien a veces pueden aparecer bosses del mar enojados por pezcar en sus territorios pero calma no te harán nada malo... bueno si te harán`
