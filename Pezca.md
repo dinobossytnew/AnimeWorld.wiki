@@ -21,4 +21,4 @@
 `Los tótems de pesca son una estructura multibloque de mediados a finales del juego que puede proporcionar bonificaciones pasivas mientras se pesca dentro del radio. Se pueden desbloquear y construir en el nivel 20 de pesca. Consulta la sección Tótems para obtener más información.`
 
 # ¿Crafteos ejemplo gif no se usan estos ingredientes?
-![Ejemplo](https://imgur.com/a/JAqot03)
+https://imgur.com/a/JAqot03
