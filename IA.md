@@ -1,4 +1,3 @@
-# IA 
 `Es la inteligencia artificial mas compleja que hice hasta el momento con 481 características y eventos inesperados que un solo error puede morir el mundo o tu historia aventurero "te dejo esta mini explicación abajo!".`
 
 
