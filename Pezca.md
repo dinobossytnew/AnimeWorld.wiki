@@ -22,3 +22,6 @@
 
 # ¿Crafteos ejemplo gif no se usan estos ingredientes?
 https://imgur.com/a/JAqot03
+
+# ¿Cebo?
+ `El Cebo o carnada depende del pais es para pescar diferentes peces actualmente están cada cebo para cada pez cosa que si no tienes cebo la pesca es inútil cuanto mejor de nivel sea el cebo mejor de calidad el pescado. `
