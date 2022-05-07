@@ -1,8 +1,8 @@
 `plugin de modelos 3d para que el servidor funcione`
 
 # INSTALACION
-* `No se necesita hacer nada mas que tener el packete de recurosos en habilitado.`
-* `Cuando entras al server registras por primera vez se le envia el packete de recursos.`
+* `No se necesita hacer nada mas que tener el pack de recurosos en habilitado.`
+* `Cuando entras al server registras por primera vez se le envia el pack de recursos.`
 * `Cuando entras al servidor y te logeas se te guarda en el cache del servidor la descarga del pack`
 * `Una vez logeado se te envia el pack de al jugador y no se te descarga todo sino una parte que seria la key de seguridad donde se te habilita usar el pack.`
 
