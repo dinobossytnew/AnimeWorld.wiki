@@ -12,9 +12,9 @@
 * **2.) ¿Como se consiguen?**
 * `Esta moneda es muy difícil de conseguir lamentablemente su valor es muy pero muy grande y dado esto hay un 0,01% de posibilidad de conseguirla tanto minando 0.1%, matando mobs 0.0001% o subiendo de nivel 0.4%, hay pocos caso donde el 0.9% son en las cajas donde puedes encontrar 1 o 2 gemas como máximo`
 * **3.) ¿En que se usa?**
-* `En muy pocos casos y a veces muchos el valor depende del mercado asi que seria hmm para items raros , armas de gran excala y obvimanete herramienta y equipamiento de nivel mythico.`
+* `Esta moneda la puedes usar en el mercado para adquirir  ítems raros, armas de gran escala y obviamente herramientas y equipamiento de nivel mítico..`
 * **4.) ¿Valor aproximado?**
-* `El valor base de una gema es de 50k lolis pero 1 consigue a quien la compre y quien la venda ya que con lo dificil que es conseguirla.`
+* `El valor base de una gema es de 50k lolicoins.`
 * `Esta gema no la vendas si la consgiues piensa que el valor es inimaginable dado el poco valor monetario que se le consigue.`
 
 # TOKENS
