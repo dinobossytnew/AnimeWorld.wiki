@@ -10,8 +10,7 @@
 * **1.) ¿Que son las gemas?**
 * `Las gemas son otro tipo de moneda de tipo real, en nuestro servidor es la moneda mas valiosa dentro de la economía que hay en la modalidad..`
 * **2.) ¿Como se consiguen?**
-* `Muy dificil es lamentablemente su valor es muy pero muy grande y dado esto hay un 0,01% de posibilidad de conseguirla tanto minado 0.1%, matando mobs 0.0001% o subiendo de nivel 0.4%,
-hay pocos caso donde el 0.9% es en las cajas donde puedes encontrar 1 o 2 gemas como maximo.`
+* `Esta moneda es muy difícil de conseguir lamentablemente su valor es muy pero muy grande y dado esto hay un 0,01% de posibilidad de conseguirla tanto minando 0.1%, matando mobs 0.0001% o subiendo de nivel 0.4%, hay pocos caso donde el 0.9% son en las cajas donde puedes encontrar 1 o 2 gemas como máximo`
 * **3.) ¿En que se usa?**
 * `En muy pocos casos y a veces muchos el valor depende del mercado asi que seria hmm para items raros , armas de gran excala y obvimanete herramienta y equipamiento de nivel mythico.`
 * **4.) ¿Valor aproximado?**
