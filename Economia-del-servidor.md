@@ -1,45 +1,45 @@
 # LOLICOINS
-* **1.) ¿Que es una lolicoin?**
-* `Es la moneda clasica pero modificamos su nombre y su funciones a nuestro gusto osea que si jugaste en otro servidor se le decia dinero o tal vez dolares.`
-* **2.) ¿Como se consigue?**
-* `Muy facil hay varias maneras vendiendo pezcado, vendiendo minerales en el reino amatista o objetos a otros jugadores, tambien completando misiones pueden darte dinero o subiendo de nivel.`
+* **1.) ¿Qué es una lolicoin?**
+* `Es la moneda clásica pero modificamos su nombre y su funciones a nuestro gusto ósea que si jugaste en otro servidor se le decía dinero o tal vez dólares.`
+* **2.) ¿Cómo se consiguen?**
+* `Muy fácil hay varias maneras vendiendo pescado, vendiendo minerales en el reino amatista o objetos a otros jugadores, también completando misiones pueden darte dinero o subiendo de nivel.`
 * **3.) ¿En que se usa?**
 * `Pues es una moneda mas generalizada así que se usa para casi todo,  hay algunas excepciones donde no se requieren pueden ser armas especiales o otro tipo de monedas, esta moneda se usa en una sola tienda`
 
 # GEMAS
-* **1.) ¿Que son las gemas?**
-* `Las gemas son otro tipo de moneda de tipo real, en nuestro servidor es la moneda mas valiosa dentro de la economía que hay en la modalidad..`
-* **2.) ¿Como se consiguen?**
+* **1.) ¿Qué son las gemas?**
+* `Las gemas son otro tipo de moneda de tipo real, en nuestro servidor es la moneda mas valiosa dentro de la economía que hay en la modalidad.`
+* **2.) ¿Cómo se consiguen?**
 * `Esta moneda es muy difícil de conseguir lamentablemente su valor es muy pero muy grande y dado esto hay un 0,01% de posibilidad de conseguirla tanto minando 0.1%, matando mobs 0.0001% o subiendo de nivel 0.4%, hay pocos caso donde el 0.9% son en las cajas donde puedes encontrar 1 o 2 gemas como máximo`
 * **3.) ¿En que se usa?**
-* `Esta moneda la puedes usar en el mercado para adquirir  ítems raros, armas de gran escala y obviamente herramientas y equipamiento de nivel mítico..`
+* `Esta moneda la puedes usar en el mercado para adquirir  ítems raros, armas de gran escala y obviamente herramientas y equipamiento de nivel mítico.`
 * **4.) ¿Valor aproximado?**
 * `El valor base de una gema es de 50k lolicoins.`
-* `Esta gema no la vendas si la consgiues piensa que el valor es inimaginable dado el poco valor monetario que se le consigue.`
+* `Esta gema no la vendas si la consigues piensa que el valor es inimaginable dado el poco valor monetario que se le consigue.`
 
 # TOKENS
-* **1.) ¿Que es las tokens?**
-* `Es como las gemas pero un poco mas abundante ya que esta economia es usada en las mismas modalidades de prisonop y survivalop`
+* **1.) ¿Qué son los tokens?**
+* `son como las gemas pero un poco mas abundante ya que esta moneda es usada en las mismas modalidades de Prisonop y Survivalop`
 * **2.) ¿Como se consiguen?**
-* `Muy pocas cosas dan tokens pero es un poc mas alta la posiblidad de conseguir tokens de base diria un 1.0%`
-* `La manera de conseguirla es variada depende de tu suerte en el casino, matando mobs, comprandosea a jugadores o minado cada x%`
-* `Casino 1,9% , matando mobs 1,1% , que un jugador te lo venda un 3%, minando y/o pezcando un 2,2%`
+* `Muy pocas cosas dan tokens pero es un poco mas alta la posibilidad de conseguir tokens de base diría un 1.0%`
+* `La manera de conseguirla es variada depende de tu suerte en el casino, matando mobs, comprando se la a jugadores o minando cada x%`
+* `Casino 1,9% , matando mobs 1,1% , que un jugador te lo venda un 3%, minando y/o pescando un 2,2%`
 * **3.) ¿En que se usa?**
-* `No usaremos para comprar encantamientos pero si para items y sus municiones obviamente en mazmorras hay armas de largo y corto alcance asi que deberas tener tokens siempre`
-* `Que vayas a comprar armas y municion.`
+* `No se usa  para comprar encantamientos pero si para ítems y sus municiones obviamente en las mazmorras hay armas de largo y corto alcance así que deberías tener tokens siempre`
+* `Que vayas a comprar armas y municiones.`
 * **4.) ¿Valor aproximado?**
-* `El valor base ya es de 25k de lolis y obviamente solo 1 token vale eso creme lo dificil de conseguirla es real y puede tocarte pezcando sos un ganador.`
+* `El valor base ya es de 25k de lolicoins y obviamente solo 1 token vale eso creeme lo dificil de conseguirla es real y puede si te toca pescando sos un ganador.`
 * `Obviamente no la vendas si la consigues.`
 
 # ITEMS
 * **1.)¿A que te refieres?**
-* `Me refiero a los items de grado legendario o tesoro nacional estos items cuestan una fortuna monetaria tanto en token , gems y lolis asi que el valor depende`
-* `mucho de la autoestima del jugador y su grando de negociasiones pero un legendario de base vale 300k y esto duele de conseguir.`
-* `asi que tendras que farmer con cabeza y tener en cuenta todo.`
-* `Cambiar items por nuevos con aldeanos puede ser posible pero lo mejor es que tengas cuidado si cambias con jugadores`
-* `ten en cuenta que el mas estaffas son posibles`
+* `Me refiero a los items de grado legendario o tesoro nacional estos items cuestan una fortuna monetaria tanto en token , gemas y lolicoins asi que el valor depende`
+* `mucho de la autoestima del jugador y su grado de negociaciones pero un legendario de base vale 300k y esto es dificil de conseguir.`
+* `asi que tendras que farmear con cabeza y tener en cuenta todo.`
+* `Cambiar items por otros nuevos con aldeanos puede ser posible, pero lo mejor es que tengas cuidado si cambias con jugadores`
+* `ten en cuenta que las estafas son posibles`
 
-* **`EL STAFF NO SE TOMA EN CUENTA LAS ESTAFFAS TENDRAS QUE HACERLO BIEN TU SOLO`**
+* **`EL STAFF NO SE HACE CARGO DE LAS ESTAFAS`**
 
 
 # TIEMPO DE JUEGO
@@ -48,6 +48,6 @@
 * `Sino que el uso necesario del tiempo es para subir de tier que se explicara en otro apartado.`
 
 # EXP
-* **1.) ¿La que son?**
-* `La exp es una economia fija no se puede pasar exp a otro jugador y no es una exp comun sino que se usa en alonsolevlespro que nosotors lo modificamos`
+* **1.) ¿Que son?**
+* `La exp es fija no se puede pasar exp a otro jugadores y no es una exp comun sino que se usa en alonsolevlespro que nosotros mismo lo modificamos`
 * `Ahora se llama nivels :D`
