@@ -31,7 +31,7 @@
 * Filo de barrido: aumenta el daño de barrido (Espada)
 * Espinas: devuelve el daño al atacante cuando le atacan (Armadura)
 * Toxicidad: inflige marchitez en un radio al ser atacado (Yelmo)
-* Desenmascaramiento: posibilidad de cancelar el daño de durabilidad entrante (Todos)
+* Desenmascaramiento: posibilidad de cancelar que la durabilidad baje (Todos)
 
 **Heroico**
 
