@@ -4,7 +4,7 @@
 * **2.) ¿Como se consigue?**
 * `Muy facil hay varias maneras vendiendo pezcado, vendiendo minerales en el reino amatista o objetos a otros jugadore, tambien completando misiones pueden darte dinero o subiendo de nivel.`
 * **3.) ¿En que se usa?**
-* `Pues es una economia mas generalizada asi que se usa para casi todo algunos expeciones donde no se requieren pueden ser armas especiales o otro tipo de economia o multiples tipos se usan en una sola tienda`
+* `Pues es una economia mas generalizada asi que se usa para casi todo algunos excepción donde no se requieren pueden ser armas especiales o otro tipo de economia o multiples tipos se usan en una sola tienda`
 
 # GEMAS
 * **1.) ¿Que son las gemas?**
