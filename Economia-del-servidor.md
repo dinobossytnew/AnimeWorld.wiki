@@ -8,7 +8,7 @@
 
 # GEMAS
 * **1.) ¿Que son las gemas?**
-* `Las gemas es una economia de tipo real ya que es usada en modalidades de prisonop y survivalop, pero en nuestro caso esta economia es la mas valiosa de todas.`
+* `Las gemas son otro tipo de moneda de tipo real, en nuestro servidor es la moneda mas valiosa dentro de la economía que hay en la modalidad..`
 * **2.) ¿Como se consiguen?**
 * `Muy dificil es lamentablemente su valor es muy pero muy grande y dado esto hay un 0,01% de posibilidad de conseguirla tanto minado 0.1%, matando mobs 0.0001% o subiendo de nivel 0.4%,
 hay pocos caso donde el 0.9% es en las cajas donde puedes encontrar 1 o 2 gemas como maximo.`
