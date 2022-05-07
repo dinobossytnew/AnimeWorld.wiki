@@ -6,8 +6,7 @@
 * **3.) ¿En que se usa?**
 * `Pues es una economia mas generalizada asi que se usa para casi todo algunos expeciones donde no se requieren pueden ser armas especiales o otro tipo de economia o multiples tipos se usan en una sola tienda`
 
-
-#GEMAS
+# GEMAS
 * **1.) ¿Que son las gemas?**
 * `Las gemas es una economia de tipo real ya que es usada en modalidades de prisonop y survivalop, pero en nuestro caso esta economia es la mas valiosa de todas.`
 * **2.) ¿Como se consiguen?**
@@ -19,7 +18,7 @@ hay pocos caso donde el 0.9% es en las cajas donde puedes encontrar 1 o 2 gemas 
 * `El valor base de una gema es de 50k lolis pero 1 consigue a quien la compre y quien la venda ya que con lo dificil que es conseguirla.`
 * `Esta gema no la vendas si la consgiues piensa que el valor es inimaginable dado el poco valor monetario que se le consigue.`
 
-#TOKENS
+# TOKENS
 * **1.) ¿Que es las tokens?**
 * `Es como las gemas pero un poco mas abundante ya que esta economia es usada en las mismas modalidades de prisonop y survivalop`
 * **2.) ¿Como se consiguen?**
@@ -33,7 +32,7 @@ hay pocos caso donde el 0.9% es en las cajas donde puedes encontrar 1 o 2 gemas 
 * `El valor base ya es de 25k de lolis y obviamente solo 1 token vale eso creme lo dificil de conseguirla es real y puede tocarte pezcando sos un ganador.`
 * `Obviamente no la vendas si la consigues.`
 
-#ITEMS
+# ITEMS
 * **1.)¿A que te refieres?**
 * `Me refiero a los items de grado legendario o tesoro nacional estos items cuestan una fortuna monetaria tanto en token , gems y lolis asi que el valor depende`
 * `mucho de la autoestima del jugador y su grando de negociasiones pero un legendario de base vale 300k y esto duele de conseguir.`
@@ -44,12 +43,12 @@ hay pocos caso donde el 0.9% es en las cajas donde puedes encontrar 1 o 2 gemas 
 * **`EL STAFF NO SE TOMA EN CUENTA LAS ESTAFFAS TENDRAS QUE HACERLO BIEN TU SOLO`**
 
 
-#Timepo de juego
+# Timepo de juego
 * **1.) ¿A que te refieres?**
 * `Pues basico el termino tiempo de cuanto juegas esto no se cambia con otros jugadores ni hay /time pay ni nada asi.`
 * `Sino que el uso necesario del tiempo es para subir de tier que se explicara en otro apartado.`
 
-#EXP
+# EXP
 * **1.) ¿La que son?**
 * `La exp es una economia fija no se puede pasar exp a otro jugador y no es una exp comun sino que se usa en alonsolevlespro que nosotors lo modificamos`
 * `Ahora se llama nivels :D`
