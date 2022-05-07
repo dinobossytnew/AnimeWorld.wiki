@@ -43,7 +43,7 @@ hay pocos caso donde el 0.9% es en las cajas donde puedes encontrar 1 o 2 gemas 
 * **`EL STAFF NO SE TOMA EN CUENTA LAS ESTAFFAS TENDRAS QUE HACERLO BIEN TU SOLO`**
 
 
-# Timepo de juego
+# TIEMPO DE JUEGO
 * **1.) ¿A que te refieres?**
 * `Pues basico el termino tiempo de cuanto juegas esto no se cambia con otros jugadores ni hay /time pay ni nada asi.`
 * `Sino que el uso necesario del tiempo es para subir de tier que se explicara en otro apartado.`
