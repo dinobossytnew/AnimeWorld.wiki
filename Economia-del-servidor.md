@@ -1,8 +1,8 @@
 # LOLICOINS
 * **1.) ¿Que es una lolicoin?**
-* `Es la economia clasica pero modificamos su nombre y su funciones a nuestro gusto osea que si jugaste en otro servidor se le decia dinero o tal vez dolares.`
+* `Es la moneda clasica pero modificamos su nombre y su funciones a nuestro gusto osea que si jugaste en otro servidor se le decia dinero o tal vez dolares.`
 * **2.) ¿Como se consigue?**
-* `Muy facil hay varias maneras vendiendo pezcado, vendiendo minerales en el reino amatista o objetos a otros jugadore, tambien completando misiones pueden darte dinero o subiendo de nivel.`
+* `Muy facil hay varias maneras vendiendo pezcado, vendiendo minerales en el reino amatista o objetos a otros jugadores, tambien completando misiones pueden darte dinero o subiendo de nivel.`
 * **3.) ¿En que se usa?**
 * `Pues es una economia mas generalizada asi que se usa para casi todo algunos excepción donde no se requieren pueden ser armas especiales o otro tipo de economia o multiples tipos se usan en una sola tienda`
 
