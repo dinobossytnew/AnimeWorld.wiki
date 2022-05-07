@@ -1,2 +1,2 @@
 ## LOLICOINS
-```1) ¿Que es una lolicoin?```
+**`1) ¿Que es una lolicoin?`**
