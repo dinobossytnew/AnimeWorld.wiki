@@ -1,0 +1,1 @@
+# Bienvenido a la guia de los tipos de economias del servidor como hay 5 tipos de economia en este servidor presta atencion claramente.
