@@ -47,7 +47,7 @@
 * Heroísmo: da fuerza cuando te atacan (Peto)
 * Conocimiento - aumenta la ganancia de experiencia (Herramientas)
 * Saqueo: aumenta el botín de los mob (Espada, Tridente)
-* Reparación: convierte la experiencia en daño de durabilidad (Todos)
+* Reparación: convierte la experiencia en durabilidad (Todos)
 * Multishot - dispara múltiples flechas (Ballesta)
 * Carga rápida: reduce el tiempo de cambio de la ballesta (Ballesta)
 * Mareo: inflige náuseas y debilidad al disparar (arco, ballesta)
