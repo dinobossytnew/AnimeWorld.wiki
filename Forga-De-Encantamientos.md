@@ -2,7 +2,7 @@
 
 **Básico**
 
-* Afinidad acuática - aumenta la velocidad de extracción bajo el agua (Casco)
+* Afinidad acuática - aumenta la velocidad de movimiento bajo el agua (Casco)
 * Blindado - disminuye el daño recibido de las explosiones (Mallas)
 * Zancada de profundidad: aumenta la velocidad de nado en el agua (Botas)
 * Eficiencia: aumenta la velocidad de extracción (herramientas)
