@@ -78,7 +78,7 @@
 # Polvo de encantamiento 
 * `Polvo de encantamiento, que se usa para aumentar la probabilidad de fusión del orbe de encantamiento
 *  Cada polvo de encantamiento solo se puede aplicar a un nivel específico,
-*  El polvo se combina en un inventario **(el polvo se puede dividir haciendo clic con el botón derecho sobre él o sobre él)**`
+*  El polvo se combina en un inventario **(el polvo se puede dividir haciendo clic con el botón derecho sobre él polvo)**`
 
 **Por defecto hay 5 polvos:**
  `- básico`
