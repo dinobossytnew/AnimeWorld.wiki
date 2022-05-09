@@ -75,10 +75,10 @@
 * Ráfaga mortal - daña y repele a todos los mobs en un radio al disparar (Arco, Ballesta, Tridente)
 * Rompehechizos - cancela un encantamiento entrante al ser atacado (Mallas)
 
-# Polvo de encantamiento implementado
-* `Polvo de encantamiento implementado , que se usa para aumentar la probabilidad de fusión del orbe de encantamiento.`
-* `Cada polvo de encantamiento solo se puede aplicar a un nivel específico .`
-* `El polvo se combina en un inventario **(el polvo se puede dividir haciendo clic con el botón derecho sobre él o sobre él)**`
+# Polvo de encantamiento 
+* `Polvo de encantamiento, que se usa para aumentar la probabilidad de fusión del orbe de encantamiento
+*  Cada polvo de encantamiento solo se puede aplicar a un nivel específico,
+*  El polvo se combina en un inventario **(el polvo se puede dividir haciendo clic con el botón derecho sobre él o sobre él)**`
 
 **Por defecto hay 5 polvos:**
  `- básico`
