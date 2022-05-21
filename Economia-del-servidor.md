@@ -1,4 +1,4 @@
-# LOLICOINS
+# DOBLON
 * **1.) ¿Qué es un Doblon?**
 * `Es la moneda clásica pero modificamos su nombre y su funciones a nuestro gusto ósea que si jugaste en otro servidor se le decía dinero o tal vez dólares.`
 * **2.) ¿Cómo se consiguen?**
@@ -19,7 +19,7 @@
 
 
 # LOLICOINS
-* **1.) ¿Qué son las LOLISCOINS?**
+* **1.) ¿Qué son las LolisCoins?**
 * `Las loliscoins son monedas que sueltan unas monitas personajes en minas y se usa en el tema de minas centrado y en otros como la miel.`
 * **2.) ¿Cómo se consiguen?**
 * `Solo si le pegas a Lolis con un palo llamado pentrater este les da amor a nuestras lolis y ellas amables sueltan sus LoliCoins`
