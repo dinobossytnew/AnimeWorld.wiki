@@ -1,5 +1,5 @@
-# DOBLON
-* **1.) ¿Qué es un Doblon?**
+# Dinero
+* **1.) ¿Qué es un Dinero?**
 * `Es la moneda clásica pero modificamos su nombre y su funciones a nuestro gusto ósea que si jugaste en otro servidor se le decía dinero o tal vez dólares.`
 * **2.) ¿Cómo se consiguen?**
 * `Muy fácil hay varias maneras vendiendo pescado, vendiendo minerales en el reino amatista o objetos a otros jugadores, también completando misiones pueden darte dinero o subiendo de nivel.`
@@ -28,29 +28,6 @@
 * **4.) ¿Que economia es?**
 * `El valor es inimaginable.`
 * `No se recomienda vender esta moneda porque su valor es muy elevando a demas es una economia liquida las loliscoins son una moneda basada en MiniLitros.`
-
-
-# TOKENS
-* **1.) ¿Qué son los tokens?**
-* `son como las gemas pero un poco mas abundante ya que esta moneda es usada en las mismas modalidades de Prisonop y Survivalop`
-* **2.) ¿Como se consiguen?**
-* `Muy pocas cosas dan tokens pero es un poco mas alta la posibilidad de conseguir tokens de base diría un 1.0%`
-* `La manera de conseguirla es variada depende de tu suerte en el casino, matando mobs, comprando se la a jugadores o minando cada x%`
-* `Casino 1,9% , matando mobs 1,1% , que un jugador te lo venda un 3%, minando y/o pescando un 2,2%`
-* **3.) ¿En que se usa?**
-* `No se usa  para comprar encantamientos pero si para ítems y sus municiones obviamente en las mazmorras hay armas de largo y corto alcance así que deberías tener tokens siempre`
-* `Que vayas a comprar armas y municiones.`
-* **4.) ¿Valor aproximado?**
-* `El valor base ya es de 25k de lolicoins y obviamente solo 1 token vale eso creeme lo dificil de conseguirla es real y puede si te toca pescando sos un ganador.`
-* `Obviamente no la vendas si la consigues.`
-
-# ITEMS
-* **1.)¿A que te refieres?**
-* `Me refiero a los items de grado legendario o tesoro nacional estos items cuestan una fortuna monetaria tanto en token , gemas y lolicoins asi que el valor depende`
-* `mucho de la autoestima del jugador y su grado de negociaciones pero un legendario de base vale 300k y esto es dificil de conseguir.`
-* `asi que tendras que farmear con cabeza y tener en cuenta todo.`
-* `Cambiar items por otros nuevos con aldeanos puede ser posible, pero lo mejor es que tengas cuidado si cambias con jugadores`
-* `ten en cuenta que las estafas son posibles`
 
 * **`EL STAFF NO SE HACE CARGO DE LAS ESTAFAS`**
 
