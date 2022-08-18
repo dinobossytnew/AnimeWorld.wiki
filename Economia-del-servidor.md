@@ -18,7 +18,7 @@
 * `Esta gema no la vendas si la consigues piensa que el valor es inimaginable dado el poco valor monetario que se le consigue.`
 
 
-# LOLICOINS
+# LOLICOINS (SACADO POR BUGS)
 * **1.) ¿Qué son las LolisCoins?**
 * `Las loliscoins son monedas que sueltan unas monitas personajes en minas y se usa en el tema de minas centrado y en otros como la miel.`
 * **2.) ¿Cómo se consiguen?**
